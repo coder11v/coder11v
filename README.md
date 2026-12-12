@@ -57,7 +57,7 @@ I love turning complex problems into simple, elegant solutions.”
 
 
 ## My latest thoughts:
-<!-- BLOG-POST-LIST:START -->- [First Entry: Welcome to My Blog](https://blog.veerbajaj.com/blog/welcome/) — *Jul 11, 2026*<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [The secret language of AI agents](https://blog.veerbajaj.com/blog/neuralese/) — *Dec 11, 2026*- [First Entry: Welcome to My Blog](https://blog.veerbajaj.com/blog/welcome/) — *Jul 11, 2026*<!-- BLOG-POST-LIST:END -->
 
 
 ## Featured Projects
